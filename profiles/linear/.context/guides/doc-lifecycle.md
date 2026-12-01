@@ -6,11 +6,11 @@ The Linear workspace, team, and project are named in `AGENTS.md` under `## Track
 
 ## Drafts
 
-| Stage | Issue title | Label | Parent issue |
-|---|---|---|---|
-| Brief | `Brief: <title>` | `doc-brief` | none |
-| Design | `Design <n>: <title>` | `doc-design` | the brief |
-| Spec | `Spec <n>.<row>: <title>` | `doc-spec` | its design, or the brief when the design is skipped |
+| Stage  | Issue title               | Label        | Parent issue                                        |
+| ------ | ------------------------- | ------------ | --------------------------------------------------- |
+| Brief  | `Brief: <title>`          | `doc-brief`  | none                                                |
+| Design | `Design <n>: <title>`     | `doc-design` | the brief                                           |
+| Spec   | `Spec <n>.<row>: <title>` | `doc-spec`   | its design, or the brief when the design is skipped |
 
 - A draft is an issue in the team's Backlog state with its `doc-*` label and without `doc-accepted`. The issue description is the doc.
 - `<n>` is the next unused number among the brief's sub-issues titled `Design <n>:`, counting 1, 2, 3 in creation order; numbers are never reused.
