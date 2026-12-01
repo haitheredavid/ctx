@@ -78,7 +78,7 @@ Files compose in layers; a later layer replaces an earlier file at the same path
 2. The preset (`ctx new`, `scaffold --preset`) or the rendered generic files (`scaffold`).
 3. The profile - team workflow. Only `.context/guides/doc-lifecycle.md` differs between profiles; profiles can also add files such as scripts (executable bits are kept).
 
-The builtin `local` profile keeps briefs, designs, and specs as committed files in `.context/active/`, deleted when the work lands. More presets and profiles come from external packs listed in `~/.config/ctx/config.toml` (override the path with `CTX_CONFIG`):
+The builtin `local` profile keeps briefs, designs, and specs as committed files in `.context/active/`, deleted when the work lands. The builtin `linear` profile keeps briefs, designs, and specs as Linear issues (Backlog = draft, `doc-accepted` = accepted) and adds `.mcp.json` for the Linear MCP. More presets and profiles come from external packs listed in `~/.config/ctx/config.toml` (override the path with `CTX_CONFIG`):
 
 ```toml
 packs = ["~/work/ctx-pack"]   # each pack holds presets/ and/or profiles/ with a presets.json / profiles.json manifest

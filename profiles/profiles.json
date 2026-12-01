@@ -1,3 +1,4 @@
 {
+  "linear": "Docs as Linear issues: Backlog issue = draft, doc-accepted label = accepted, published through the Linear MCP. Adds .mcp.json for the Linear MCP.",
   "local": "Personal default: briefs, designs, and specs are committed files in .context/active/, deleted when the work lands."
 }
